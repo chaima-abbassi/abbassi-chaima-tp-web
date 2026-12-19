@@ -5,7 +5,7 @@
 **Année universitaire :** 2026 - 2027  
 
 ## Lien du site déployé (GitHub Pages)
-[Accéder aux mini-projets en ligne](https://chaima-abbassi.github.io/abbassi-chaima-tp-web/)
+[(https://chaima-abbassi.github.io/abbassi-chaima-tp-web/)]
 
 ## Contenu du dépôt
 Ce dépôt regroupe les mini-projets réalisés dans le cadre du TP de Programmation Web (HTML5, CSS3 et JavaScript pur, sans frameworks) :
