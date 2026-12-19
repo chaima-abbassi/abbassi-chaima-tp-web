@@ -1,7 +1,7 @@
 # TP Programmation Web - ESEN La Manouba
 
 **Étudiante :** Chaima Abbassi  
-**Filière :** L2 BIS *
+**Filière :** L2 BIS 
 **Année universitaire :** 2026 - 2027  
 
 ## Lien du site déployé (GitHub Pages)
