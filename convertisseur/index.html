@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convertisseur de Devises - TP Programmation Web</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Convertisseur de Devises</h1>
+        <nav>
+            <a href="../index.html">← Retour à l'accueil</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="zone-convertisseur">
+            <form id="form-convertisseur">
+                <div class="champ">
+                    <label for="montant">Montant à convertir :</label>
+                    <input type="text" id="montant" placeholder="Ex : 100">
+                </div>
+
+                <div class="grille-devises">
+                    <div class="champ">
+                        <label for="devise-depart">De :</label>
+                        <select id="devise-depart">
+                            <option value="TND" selected="selected">Dinar Tunisien (TND)</option>
+                            <option value="EUR">Euro (EUR)</option>
+                            <option value="USD">Dollar Américain (USD)</option>
+                            <option value="GBP">Livre Sterling (GBP)</option>
+                        </select>
+                    </div>
+
+                    <div class="zone-inverser">
+                        <button type="button" id="btn-inverser" title="Inverser les devises">⇄ Inverser</button>
+                    </div>
+
+                    <div class="champ">
+                        <label for="devise-arrivee">Vers :</label>
+                        <select id="devise-arrivee">
+                            <option value="TND">Dinar Tunisien (TND)</option>
+                            <option value="EUR" selected="selected">Euro (EUR)</option>
+                            <option value="USD">Dollar Américain (USD)</option>
+                            <option value="GBP">Livre Sterling (GBP)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <button type="submit" id="btn-convertir">Convertir</button>
+            </form>
+
+            <p id="message-erreur" class="erreur"></p>
+
+            <div class="zone-resultat">
+                <p>Résultat :</p>
+                <p id="resultat" class="valeur-resultat">0.00 EUR</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>TP Programmation Web - ESEN La Manouba | Chaima Abbassi</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,147 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #222222;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    color: #1e3a8a;
+    margin-bottom: 8px;
+}
+
+header a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+header a:hover {
+    text-decoration: underline;
+}
+
+main {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 25px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+}
+
+.champ {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+input[type="text"],
+select {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #94a3b8;
+    border-radius: 5px;
+    background-color: #ffffff;
+}
+
+input[type="text"]:focus,
+select:focus {
+    outline: none;
+    border: 2px solid #2563eb;
+}
+
+/* Grille à 3 colonnes : Devise départ | Bouton inverser | Devise arrivée */
+.grille-devises {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    grid-gap: 10px;
+    align-items: end;
+}
+
+.zone-inverser {
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+#btn-inverser {
+    padding: 10px 12px;
+    font-size: 15px;
+    background-color: #e2e8f0;
+    color: #1e293b;
+    border: 1px solid #94a3b8;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#btn-inverser:hover {
+    background-color: #cbd5e1;
+}
+
+#btn-convertir {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: #2563eb;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#btn-convertir:hover {
+    background-color: #1d4ed8;
+}
+
+.erreur {
+    color: #dc2626;
+    font-size: 14px;
+    min-height: 20px;
+    margin-top: 10px;
+    text-align: center;
+}
+
+.zone-resultat {
+    margin-top: 15px;
+    padding: 15px;
+    background-color: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.valeur-resultat {
+    font-size: 24px;
+    font-weight: bold;
+    color: #1e3a8a;
+    margin-top: 5px;
+}
+
+footer {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 14px;
+    color: #555555;
+}
+
+/* Responsive pour mobile */
+@media (max-width: 550px) {
+    .grille-devises {
+        grid-template-columns: 1fr;
+    }
+}
