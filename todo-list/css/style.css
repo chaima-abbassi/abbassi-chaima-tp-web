@@ -1,0 +1,196 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #222222;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    color: #1e3a8a;
+    margin-bottom: 8px;
+}
+
+header a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+header a:hover {
+    text-decoration: underline;
+}
+
+main {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 25px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+/* Grille à 2 colonnes vue dans le chapitre 8 (Grid Layout) */
+.ligne-saisie {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-gap: 10px;
+}
+
+#input-tache {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #94a3b8;
+    border-radius: 5px;
+}
+
+#input-tache:focus {
+    outline: none;
+    border: 2px solid #2563eb;
+}
+
+#btn-ajouter {
+    padding: 10px 18px;
+    font-size: 16px;
+    background-color: #2563eb;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#btn-ajouter:hover {
+    background-color: #1d4ed8;
+}
+
+.erreur {
+    color: #dc2626;
+    font-size: 14px;
+    min-height: 20px;
+    margin-top: 6px;
+}
+
+.zone-filtres {
+    margin-top: 15px;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.groupe-filtres {
+    margin-bottom: 10px;
+}
+
+/* Boutons alignés en ligne avec inline-block (chapitre 7) */
+.btn-filtre {
+    display: inline-block;
+    padding: 6px 12px;
+    margin-right: 5px;
+    font-size: 14px;
+    background-color: #e2e8f0;
+    color: #334155;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-filtre.actif {
+    background-color: #1e3a8a;
+    color: #ffffff;
+}
+
+#compteur-taches {
+    font-weight: bold;
+    color: #475569;
+    font-size: 15px;
+}
+
+#liste-taches {
+    list-style-type: none;
+}
+
+/* Chaque tâche utilise une grille simple : texte à gauche, boutons à droite */
+.tache-item {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-gap: 10px;
+    align-items: center;
+    padding: 10px 12px;
+    margin-bottom: 10px;
+    background-color: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+}
+
+.tache-gauche input[type="checkbox"] {
+    margin-right: 8px;
+    cursor: pointer;
+}
+
+.tache-texte.terminee {
+    text-decoration: line-through;
+    color: #94a3b8;
+}
+
+.btn-modifier,
+.btn-supprimer {
+    display: inline-block;
+    padding: 6px 10px;
+    margin-left: 4px;
+    font-size: 13px;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-modifier {
+    background-color: #d97706;
+}
+
+.btn-modifier:hover {
+    background-color: #b45309;
+}
+
+.btn-supprimer {
+    background-color: #dc2626;
+}
+
+.btn-supprimer:hover {
+    background-color: #b91c1c;
+}
+
+footer {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 14px;
+    color: #555555;
+}
+
+/* Media query pour petits écrans (mobile) */
+@media (max-width: 480px) {
+    .ligne-saisie,
+    .tache-item {
+        grid-template-columns: 1fr;
+    }
+
+    .tache-actions {
+        text-align: right;
+    }
+}

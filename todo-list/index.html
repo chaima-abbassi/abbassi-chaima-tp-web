@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List - TP Programmation Web</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Gestionnaire de Tâches</h1>
+        <nav>
+            <a href="../index.html">← Retour à l'accueil</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="zone-ajout">
+            <form id="form-tache">
+                <label for="input-tache">Nouvelle tâche :</label>
+                <div class="ligne-saisie">
+                    <input type="text" id="input-tache" placeholder="Saisir une tâche...">
+                    <button type="submit" id="btn-ajouter">Ajouter</button>
+                </div>
+            </form>
+            <p id="message-erreur" class="erreur"></p>
+        </section>
+
+        <section class="zone-filtres">
+            <div class="groupe-filtres">
+                <button type="button" id="filtre-toutes" class="btn-filtre actif">Toutes</button>
+                <button type="button" id="filtre-actives" class="btn-filtre">Actives</button>
+                <button type="button" id="filtre-terminees" class="btn-filtre">Terminées</button>
+            </div>
+            <p id="compteur-taches">0 tâche restante</p>
+        </section>
+
+        <section class="zone-liste">
+            <ul id="liste-taches"></ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>TP Programmation Web - ESEN La Manouba | Chaima Abbassi</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
