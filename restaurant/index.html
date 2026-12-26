@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dar El Bey - Restaurant Tunisien</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="entete-contenu">
+            <h1 class="logo">Dar El Bey</h1>
+            <button type="button" id="btn-hamburger" aria-label="Ouvrir le menu">☰ Menu</button>
+            <nav id="menu-nav" class="menu-ferme">
+                <ul>
+                    <li><a href="#accueil">Accueil</a></li>
+                    <li><a href="#carte">Carte des plats</a></li>
+                    <li><a href="#apropos">À propos</a></li>
+                    <li><a href="#reservation">Réservation</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="accueil" class="section-accueil">
+            <h2>Bienvenue chez Dar El Bey</h2>
+            <p>Découvrez le goût authentique de la gastronomie tunisienne préparée avec des produits frais du terroir.</p>
+            <a href="#reservation" class="btn-principal">Réserver une table</a>
+        </section>
+
+        <section id="carte" class="section-carte">
+            <h2>Notre Carte des Plats</h2>
+            <div class="grille-plats">
+                <article class="carte-plat">
+                    <h3>Couscous Royal</h3>
+                    <p>Semoule fine roulée à la main, agneau fondant, légumes de saison et pois chiches.</p>
+                    <p class="prix">28.00 TND</p>
+                </article>
+
+                <article class="carte-plat">
+                    <h3>Ojja aux Merguez</h3>
+                    <p>Sauce tomate épicée à l'harissa maison, merguez grillées et œufs pochés.</p>
+                    <p class="prix">18.50 TND</p>
+                </article>
+
+                <article class="carte-plat">
+                    <h3>Brik Croustillant au Thon</h3>
+                    <p>Feuille de malsouka dorée, thon entier, câpres, persil frais et œuf coulant.</p>
+                    <p class="prix">7.50 TND</p>
+                </article>
+
+                <article class="carte-plat">
+                    <h3>Salade Méchouia</h3>
+                    <p>Poivrons et tomates grillés au feu de bois, huile d'olive vierge, thon et olives.</p>
+                    <p class="prix">11.00 TND</p>
+                </article>
+
+                <article class="carte-plat">
+                    <h3>Daurade Royale Grillée</h3>
+                    <p>Poisson frais du jour grillé au citron, accompagné de tastira et riz parfumé.</p>
+                    <p class="prix">32.00 TND</p>
+                </article>
+
+                <article class="carte-plat">
+                    <h3>Assida Zgougou</h3>
+                    <p>Crème traditionnelle aux pignons d'Alep, crème pâtissière et fruits secs grillés.</p>
+                    <p class="prix">9.50 TND</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="apropos" class="section-apropos">
+            <h2>À propos de nous</h2>
+            <p>Situé au cœur de Tunis, <strong>Dar El Bey</strong> perpétue depuis 2012 le savoir-faire culinaire tunisien dans une ambiance conviviale et chaleureuse.</p>
+            <p>Toutes nos recettes sont cuisinées chaque matin à partir d'ingrédients locaux soigneusement sélectionnés.</p>
+        </section>
+
+        <section id="reservation" class="section-reservation">
+            <h2>Réserver une table</h2>
+            <form id="form-reservation">
+                <div class="champ">
+                    <label for="nom-client">Nom complet :</label>
+                    <input type="text" id="nom-client" placeholder="Votre nom et prénom">
+                </div>
+
+                <div class="champ">
+                    <label for="date-reservation">Date de réservation :</label>
+                    <input type="date" id="date-reservation">
+                </div>
+
+                <div class="champ">
+                    <label for="nb-personnes">Nombre de personnes :</label>
+                    <input type="number" id="nb-personnes" min="1" max="20" placeholder="Ex : 4">
+                </div>
+
+                <div class="champ">
+                    <label for="remarque">Remarque (optionnel) :</label>
+                    <textarea id="remarque" rows="3" placeholder="Allergies, table en terrasse..."></textarea>
+                </div>
+
+                <button type="submit" id="btn-reserver">Confirmer la réservation</button>
+            </form>
+            <p id="message-reservation" class="message-retour"></p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="grille-footer">
+            <div>
+                <h3>Horaires d'ouverture</h3>
+                <p>Lundi - Vendredi : 12h00 - 23h00</p>
+                <p>Samedi - Dimanche : 12h00 - 00h00</p>
+            </div>
+            <div>
+                <h3>Coordonnées</h3>
+                <p>Adresse : 15 Avenue Habib Bourguiba, Tunis</p>
+                <p>Téléphone : +216 71 000 111</p>
+                <p><a href="../index.html">← Retour à l'accueil du TP</a></p>
+            </div>
+        </div>
+        <p class="copyright">TP Programmation Web - ESEN La Manouba | Chaima Abbassi</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
