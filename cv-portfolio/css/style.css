@@ -1,0 +1,361 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+/* En-tête du CV */
+header {
+    background-color: #1e3a8a;
+    color: #ffffff;
+    padding: 25px 20px 15px 20px;
+}
+
+.entete-grille {
+    max-width: 960px;
+    margin: 0 auto 20px auto;
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    grid-gap: 20px;
+    align-items: center;
+}
+
+.avatar {
+    width: 75px;
+    height: 75px;
+    background-color: #3b82f6;
+    color: #ffffff;
+    font-size: 28px;
+    font-weight: bold;
+    text-align: center;
+    line-height: 75px;
+    border-radius: 50%;
+    border: 3px solid #ffffff;
+}
+
+.infos-perso h1 {
+    font-size: 28px;
+    margin-bottom: 4px;
+}
+
+.titre-profil {
+    color: #dbeafe;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.coordonnees {
+    font-size: 14px;
+}
+
+.coordonnees a {
+    color: #93c5fd;
+    text-decoration: none;
+}
+
+.coordonnees a:hover {
+    text-decoration: underline;
+}
+
+#btn-theme {
+    padding: 8px 14px;
+    font-size: 14px;
+    font-weight: bold;
+    background-color: #ffffff;
+    color: #1e3a8a;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#btn-theme:hover {
+    background-color: #dbeafe;
+}
+
+/* Barre de navigation */
+.menu-sections {
+    max-width: 960px;
+    margin: 0 auto;
+    border-top: 1px solid #3b82f6;
+    padding-top: 12px;
+}
+
+.menu-sections ul {
+    list-style-type: none;
+    text-align: center;
+}
+
+.menu-sections ul li {
+    display: inline-block;
+    margin: 0 12px;
+}
+
+.menu-sections ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.menu-sections ul li a:hover {
+    color: #93c5fd;
+    text-decoration: underline;
+}
+
+/* Contenu principal */
+main {
+    max-width: 960px;
+    margin: 25px auto;
+    padding: 0 15px;
+}
+
+.bloc-cv {
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 25px;
+    margin-bottom: 22px;
+}
+
+.bloc-cv h2 {
+    color: #1e3a8a;
+    border-bottom: 2px solid #2563eb;
+    padding-bottom: 8px;
+    margin-bottom: 18px;
+    font-size: 22px;
+}
+
+/* Formation et expériences */
+.element-parcours {
+    margin-bottom: 16px;
+    padding-left: 12px;
+    border-left: 3px solid #3b82f6;
+}
+
+.element-parcours:last-child {
+    margin-bottom: 0;
+}
+
+.element-parcours h3 {
+    font-size: 17px;
+    color: #0f172a;
+}
+
+.date-lieu {
+    font-size: 14px;
+    color: #64748b;
+    font-style: italic;
+    margin-bottom: 5px;
+}
+
+/* Compétences en Grid */
+.grille-competences {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-gap: 15px;
+}
+
+.carte-competence {
+    background-color: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    padding: 15px;
+    text-align: center;
+}
+
+.carte-competence h3 {
+    color: #1d4ed8;
+    margin-bottom: 8px;
+}
+
+.carte-competence p {
+    font-size: 14px;
+}
+
+/* Projets en Grid */
+.grille-projets {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 18px;
+}
+
+.carte-projet {
+    background-color: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-top: 4px solid #2563eb;
+    border-radius: 6px;
+    padding: 18px;
+}
+
+.carte-projet h3 {
+    color: #1e3a8a;
+    margin-bottom: 8px;
+}
+
+.carte-projet p {
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.lien-projet {
+    display: inline-block;
+    padding: 7px 12px;
+    background-color: #2563eb;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    border-radius: 4px;
+}
+
+.lien-projet:hover {
+    background-color: #1d4ed8;
+}
+
+/* Formulaire de contact */
+.champ {
+    margin-bottom: 14px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    font-size: 15px;
+    border: 1px solid #94a3b8;
+    border-radius: 5px;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border: 2px solid #2563eb;
+}
+
+#btn-envoyer {
+    padding: 11px 22px;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: #2563eb;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#btn-envoyer:hover {
+    background-color: #1d4ed8;
+}
+
+.message-retour {
+    margin-top: 12px;
+    font-weight: bold;
+    min-height: 22px;
+}
+
+.succes {
+    color: #15803d;
+}
+
+.erreur {
+    color: #dc2626;
+}
+
+/* Bouton fixe Retour en haut (position: fixed du chapitre 7) */
+#btn-haut {
+    display: none;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 10px 15px;
+    background-color: #1e3a8a;
+    color: #ffffff;
+    border: 1px solid #ffffff;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#btn-haut:hover {
+    background-color: #2563eb;
+}
+
+/* Pied de page */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #1e293b;
+    color: #e2e8f0;
+    font-size: 14px;
+}
+
+/* --- MODE SOMBRE (activé par JavaScript) --- */
+body.mode-sombre {
+    background-color: #0f172a;
+    color: #f1f5f9;
+}
+
+body.mode-sombre .bloc-cv {
+    background-color: #1e293b;
+    border-color: #334155;
+}
+
+body.mode-sombre .bloc-cv h2,
+body.mode-sombre .element-parcours h3,
+body.mode-sombre .carte-projet h3 {
+    color: #93c5fd;
+}
+
+body.mode-sombre .date-lieu {
+    color: #94a3b8;
+}
+
+body.mode-sombre .carte-competence,
+body.mode-sombre .carte-projet {
+    background-color: #0f172a;
+    border-color: #334155;
+}
+
+body.mode-sombre input[type="text"],
+body.mode-sombre input[type="email"],
+body.mode-sombre textarea {
+    background-color: #0f172a;
+    color: #f1f5f9;
+    border-color: #475569;
+}
+
+/* Responsive tablette et mobile */
+@media (max-width: 800px) {
+    .grille-competences {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .entete-grille {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .avatar {
+        margin: 0 auto;
+    }
+
+    .grille-competences,
+    .grille-projets {
+        grid-template-columns: 1fr;
+    }
+}
